@@ -1,0 +1,21 @@
+# --- Pliki systemowe macOS ---
+.DS_Store
+._*
+
+# --- Foldery edytorów ---
+.vscode/
+.idea/
+
+# --- Pliki tymczasowe, kopie, archiwa ---
+*.tmp
+*.bak
+*.zip
+*.rar
+
+# --- Dokumentacja do raportu ---
+*.docx
+*.pdf
+
+# --- Dodatkowo: miniatury systemowe (Windows / macOS) ---
+Thumbs.db
+
