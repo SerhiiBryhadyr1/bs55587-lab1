@@ -1,0 +1,131 @@
+body {
+    font-family: "Georgia", serif;
+    background: url("ChatGPT\ Image\ 13\ жовт.\ 2025\ р.\,\ 16_39_20.png") no-repeat center center fixed;
+    background-size: cover;
+    color: #ddd;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Header i footer */
+  header, footer {
+    background: rgba(0, 0, 0, 0.8);
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 2px solid #00aaff;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.6);
+  }
+  
+  footer {
+    border-top: 2px solid #00aaff;
+    border-bottom: none;
+    font-size: 0.9em;
+    color: #aaa;
+  }
+  
+  /* Tytuł */
+  h1 {
+    color: #00aaff;
+    font-family: "Trebuchet MS", sans-serif;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  
+  /* Menu */
+  nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 0;
+    margin-top: 15px;
+  }
+  
+  nav a {
+    color: #00aaff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+  }
+  
+  nav a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 8px #00aaff;
+  }
+  
+  /* Sekcje */
+  main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    padding: 40px 10px;
+  }
+  
+  section {
+    background: rgba(20, 20, 20, 0.8); /* półprzezroczyste ciemne tło */
+    border: 1px solid rgba(200, 200, 200, 0.3); /* jasna linia obwódки */
+    border-radius: 15px;
+    width: 80%;
+    max-width: 850px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(5px);
+    transition: transform 0.25s ease, box-shadow 0.25s ease; /* плавна анімація */
+  }
+  
+  /* Efekt przy najechaniu myszką */
+  section:hover {
+    transform: scale(1.03); /* легке збільшення */
+    box-shadow: 0 8px 25px rgba(0, 170, 255, 0.6); /* підсвічування */
+    cursor: pointer;
+  }
+  
+  /* Nagłówки */
+  h2 {
+    color: #00aaff;
+    border-bottom: 1px solid #00aaff;
+    padding-bottom: 5px;
+    display: inline-block;
+  }
+  
+  h3 {
+    color: #66ccff;
+    margin-top: 15px;
+  }
+  
+  /* Listy */
+  ul li {
+    list-style-type: circle;
+    margin-left: 20px;
+    margin-bottom: 5px;
+  }
+  
+  /* Linki w treści */
+  a {
+    color: #66ccff;
+    text-decoration: none;
+  }
+  
+  a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 5px #00aaff;
+  }
+  
+  /* Responsywność */
+  @media (max-width: 600px) {
+    nav ul {
+      flex-direction: column;
+      gap: 10px;
+    }
+  
+    section {
+      width: 90%;
+      padding: 15px;
+    }
+  
+    h1 {
+      font-size: 1.2em;
+    }
+  }
+  

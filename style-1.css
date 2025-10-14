@@ -1,0 +1,214 @@
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background-color: #fdfdfd;
+    color: #333;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* HEADER — zdjęcie z gradientem */
+  header {
+    position: relative;
+    text-align: left;
+    padding: 60px 10% 40px;
+    border-bottom: 2px solid #cde2f8;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    --header-photo: url("idm07058_header.jpg.webp");
+    background: var(--header-photo) no-repeat center center;
+    background-size: cover;
+  }
+  
+  header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(220, 238, 255, 0.6), rgba(249, 249, 249, 0.95));
+    backdrop-filter: blur(4px);
+    z-index: 0;
+  }
+  
+  header * {
+    position: relative;
+    z-index: 1;
+  }
+  
+  h1 {
+    color: #0066cc;
+    font-size: 2.4em;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+  }
+  
+  /* MENU */
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+  }
+  
+  nav a {
+    color: #004477;
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+  }
+  
+  nav a::after {
+    content: "";
+    position: absolute;
+    bottom: -3px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: #0077cc;
+    transition: width 0.3s;
+  }
+  
+  nav a:hover::after {
+    width: 100%;
+  }
+  
+  /* --- GŁÓWNY UKŁAD --- */
+  main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto 250px auto;
+    grid-template-areas:
+      "city mountain"
+      "photos photos"
+      "promo promo";
+    gap: 40px;
+    justify-items: center;
+    padding: 60px 10%;
+    width: 100%;
+    box-sizing: border-box;
+  }
+  
+  /* --- SEKCJE --- */
+  main section:nth-child(1) {
+    grid-area: city;
+  }
+  
+  main section:nth-child(2) {
+    grid-area: mountain;
+  }
+  
+  main section:nth-child(3) {
+    grid-area: promo;
+  }
+  
+  /* Bloki (rowery miejskie / górskie) */
+  section {
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    padding: 30px;
+    width: 100%;
+    max-width: 480px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+  
+  section:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 25px rgba(0, 100, 200, 0.2);
+  }
+  
+  /* --- OBSZAR NA ZDJĘCIA --- */
+  main::before {
+    content: "";
+    grid-area: photos;
+    display: block;
+    width: 100%;
+    height: 250px;
+    background: url("ChatGPT\ Image\ 13\ жовт.\ 2025\ р.\,\ 16_21_56.png") left center / 49% no-repeat,
+                url("ChatGPT\ Image\ 13\ жовт.\ 2025\ р.\,\ 16_22_00.png") right center / 49% no-repeat;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  }
+  
+  /* PROMOCJE */
+  main section:nth-child(3) {
+    background: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    padding: 40px;
+    width: 100%;
+    max-width: 1100px;
+  }
+  
+  main section:nth-child(3) h2 {
+    color: #0077cc;
+    border-left: 5px solid #0077cc;
+    padding-left: 15px;
+    margin-bottom: 15px;
+  }
+  
+  main section:nth-child(3) ul {
+    color: #555;
+    line-height: 1.6;
+  }
+
+  /* Dodatkowe sekcje pod promocjami */
+main section:nth-child(4),
+main section:nth-child(5) {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  padding: 40px;
+  width: 100%;
+  max-width: 1100px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+main section:nth-child(4):hover,
+main section:nth-child(5):hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 25px rgba(0, 100, 200, 0.2);
+}
+
+main section:nth-child(4) h2,
+main section:nth-child(5) h2 {
+  color: #0077cc;
+  border-left: 5px solid #0077cc;
+  padding-left: 15px;
+  margin-bottom: 15px;
+}
+
+  
+  /* STOPKA */
+  footer {
+    background: #f5f8fc;
+    text-align: center;
+    padding: 25px;
+    font-size: 0.9em;
+    color: #666;
+    border-top: 2px solid #cde2f8;
+  }
+  
+  /* RESPONSYWNOŚĆ */
+  @media (max-width: 900px) {
+    main {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    main::before {
+      height: 200px;
+      background-size: cover;
+      border-radius: 15px;
+    }
+  
+    section {
+      max-width: 100%;
+    }
+    header {
+        text-align: center;
+      }
+      
+  }
+  
