@@ -1,0 +1,92 @@
+/* TŁO */
+#background {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("foto1.jpg");
+    background-size: cover;
+    background-position: center;
+    filter: brightness(85%);
+    z-index: -1;
+}
+
+/* GŁÓWNE OKNO */
+#container {
+    max-width: 650px;
+    margin: 0 auto;
+    margin-top: 30px;
+    background: rgba(255, 240, 240, 0.7);
+    padding: 20px;
+    border-radius: 18px;
+    text-align: center;
+    border: 2px solid rgba(255, 255, 255, 0.6);
+    box-shadow: 0px 0px 12px rgba(0,0,0,0.2);
+}
+
+/* INPUT + BUTTON */
+#search-box {
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 10px;
+    font-size: 16px;
+    width: 65%;
+    border-radius: 12px;
+    border: 2px solid #ffffff;
+    background: rgba(255,255,255,0.85);
+}
+
+button {
+    padding: 10px 15px;
+    border-radius: 12px;
+    border: 2px solid #fff;
+    background: rgba(255,255,255,0.85);
+    cursor: pointer;
+}
+
+/* AKTUALNA POGODA */
+#current-weather {
+    margin-top: 20px;
+    background: rgba(255,255,255,0.85);
+    padding: 20px;
+    border-radius: 18px;
+    text-align: center;
+    border: 2px solid rgba(255,255,255,0.6);
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+/* LISTA PROGNOZY */
+#forecast {
+    max-height: 450px;
+    overflow-y: auto;
+    padding: 10px;
+}
+
+/* POJEDYNCZY BLOK PROGNOZY (JAK NA ZDJĘCIU) */
+.forecast-block {
+    display: flex;
+    align-items: center;
+    background: rgba(255,255,255,0.85);
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 18px;
+    border: 2px solid rgba(255,255,255,0.6);
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+/* KÓŁKO (IKONA POGODY) */
+.weather-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 15px;
+    background-color: #d18074; 
+}
+
+/* TEKST WEWNĄTRZ BLOKU */
+.forecast-info {
+    text-align: left;
+}
